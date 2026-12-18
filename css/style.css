@@ -195,6 +195,74 @@ header {
     margin: 2vh 0;
 }
 
+/* Footer */
+footer {
+    position: relative;
+    width: 100%;
+    padding-top: 8vw;
+
+    .footerimg {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    .footer-content {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        box-sizing: border-box;
+        padding: 2vw 5vw;
+        text-align: right;
+        color: var(--color-font-primary);
+
+        /* Social-Media-Icons links */
+        > div:first-child {
+            display: flex;
+            align-items: center;
+            gap: 1.5vw;
+
+            img {
+                width: 2.5vw;
+                height: auto;
+                display: block;
+            }
+        }
+
+        /* Navigation + Copyright rechts */
+        .footer-right {
+            text-align: right;
+            color: var(--color-font-primary);
+        }
+        ul {
+            list-style: none;
+            margin-bottom: 0.5em;
+        }
+        a {
+            color: var(--color-font-primary);
+            font-family: var(--font-secondary);
+            font-weight: bolder;
+            font-size: 1.2em;
+        }
+        a:hover {
+            color: var(--color-accent1);
+        }
+        .copyright {
+            border-top: 2px solid var(--color-font-primary);
+            padding-top: 0.4em;
+            color: var(--color-font-primary);
+        }
+    }
+}
+
+
+
+/* Individueller Teil je nach Seite */
+
+
 /* Home-Site Nutri Facts */
 .nutri-facts {
     display: flex;
@@ -429,50 +497,6 @@ header {
     }
 }
 
-/* Footer */
-footer {
-    position: relative;
-    width: 100%;
-    padding-top: 8vw;
-
-    .footerimg {
-        width: 100%;
-        height: auto;
-        display: block;
-    }
-    .footer-content {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        display: flex;
-        align-items: flex-end;
-        justify-content: space-between;
-        box-sizing: border-box;
-        padding: 2vw 5vw;
-        text-align: right;
-        color: var(--color-font-primary);
-
-        ul {
-            list-style: none;
-            margin-bottom: 0.5em;
-        }
-        a {
-            color: var(--color-font-primary);
-            font-family: var(--font-secondary);
-            font-weight: bolder;
-            font-size: 1.2em;
-        }
-        a:hover {
-            color: var(--color-accent1);
-        }
-        .copyright {
-            border-top: 2px solid var(--color-font-primary);
-            padding-top: 0.4em;
-        }
-    }
-}
-
 
 
 
@@ -536,6 +560,59 @@ footer {
         height: auto;
     }
 }
+
+/* Responsive Teil Footer */
+@media (max-width: 750px) {
+    footer {
+        padding-top: 40px;
+
+        .footerimg {
+            width: 100%;
+            height: auto;
+        }
+
+        .footer-content {
+            position: static;
+            background-color: var(--color-primary);
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 20px;
+            padding: 30px 20px;
+
+            > div:first-child {
+                gap: 20px;
+
+                img {
+                    width: 32px;
+                }
+            }
+
+            .footer-right {
+                text-align: center;
+                width: 100%;
+            }
+
+            ul {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 15px 25px;
+                margin-bottom: 12px;
+            }
+
+            a {
+                font-size: 1.1em;
+            }
+
+            .copyright {
+                display: inline-block;
+                padding: 6px 20px 0 20px;
+            }
+        }
+    }
+}
+
 
 
 /* Responsive Layout für Rezepte */
