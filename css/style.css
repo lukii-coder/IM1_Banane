@@ -16,30 +16,31 @@
     src: url("../fonts/Baloo2-Regular.woff2") format("woff2");
 }
 
+
 :root {
-    /* Variablen aller Farben der Webseite - Light Mode */
+    /*VAriablen White Mode */
     --color-primary: #F8D057;
     --color-secondary: #9C632F;
     --color-accent1: #79C4E9;
     --color-font-primary: #000000;
     --color-font-secondary: #ffffff;
     --color-font-accent1: #F8D057;
-
-    /* Variablen aller Schriften der Webseite */
+    /*Variablen aller Schriften der Webseite*/
     --font-primary: "Banana", Arial, sans-serif;
     --font-secondary: "BalooBhaijaan", Arial, sans-serif;
     --font-fliesstext: "Baloo2", Arial, sans-serif;
-
-    /* Allgemeine Variablen */
-    --globalmaxwidth: 80vw;
+    /*Allgemeine Variablen*/
+    --globalmaxwidth: min(80vw, 1200px);
     --globalborderadius: 25px;
 }
 
 [data-theme="dark"] {
-    /* Variablen aller Farben der Webseite - Dark Mode */
+    /*Variablen DarkMode*/
     --color-primary: #D7B44D;
     --color-secondary: #68411E;
     --color-accent1: #4D788E;
+    --color-font-primary: #000000;
+    --color-font-secondary: #ffffff;
     --color-font-accent1: #D7B44D;
 }
 
@@ -52,30 +53,30 @@
 h1 {
     font-family: var(--font-primary);
     color: var(--color-font-secondary);
-    font-size: 12vw;
+    font-size: min(12vw, 9rem);
     text-align: center;
     padding: 0 5vw;
     margin: auto 0;
 }
-
 h2 {
     font-family: var(--font-secondary);
-    font-size: 5em;
+    font-size: min(5vw, 4.5rem);
 }
 h3 {
     font-family: var(--font-primary);
-    font-size: 2em;
+    font-size: min(2vw, 2rem);
     color: var(--color-font-accent1);
 }
 
-/* Braune Sections auf der Webseite */
+
+/*Braune Sections auf der Webseite*/
 .brown-background {
     background-color: var(--color-secondary);
     background-image: url("../img/banana-silouette.png");
     color: var(--color-font-secondary);
 }
 
-/* Allgemeines Styling der Buttons & Button-Links */
+/*Allgemeines Styling der Buttons*/
 button,
 .button,
 .submitform {
@@ -83,10 +84,10 @@ button,
     background-color: var(--color-accent1);
     border: none;
     border-radius: calc(var(--globalborderadius) - 10px);
-    padding: 1vw 5vw;
+    padding: min(1vw, 16px) min(4vw, 55px);
     font-family: var(--font-primary);
     color: var(--color-font-secondary);
-    font-size: 2em;
+    font-size: min(1.8vw, 1.8rem);
     transition: color 0.3s ease, background-color 0.3s ease;
 }
 
@@ -97,6 +98,7 @@ button:hover,
     cursor: pointer;
 }
 
+
 body {
     background-color: var(--color-primary);
     color: var(--color-font-primary);
@@ -105,7 +107,7 @@ body {
     overflow-x: hidden;
 }
 
-/* Header Image */
+/*Header Image*/
 header {
     background-size: cover;
     background-position: center;
@@ -127,17 +129,17 @@ header {
     background-image: url("../img/headerimg/headerimg-rezepte.jpg");
 }
 
-/* Header Navigation */
+/*Header Navigation*/
 .topnavigation {
     background-color: var(--color-secondary);
     border-radius: var(--globalborderadius);
-    font-family: var(--font-secondary);
-    font-size: 1.5vw;
+    font-family: var(--font-primary);
+    font-size: min(1.5vw, 20px);
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 2vw;
-    padding: 1.5vw 4vw;
+    gap: min(2vw, 30px);
+    padding: min(1.5vw, 20px) min(4vw, 60px);
     width: 100%;
     max-width: var(--globalmaxwidth);
     box-sizing: border-box;
@@ -151,17 +153,17 @@ header {
         span {
             font-size: 2.2em;
             color: var(--color-font-accent1);
-            font-family: var(--font-primary)
         }
     }
     img {
-        width: 3vw;
-        margin-right: 1.5vw;
+        width: min(5vw, 75px);
+        height: auto;
+        margin-right: min(1.5vw, 20px);
     }
     ul {
         list-style-type: none;
         display: flex;
-        gap: 3vw;
+        gap: min(3vw, 50px);
 
         .nav-view {
             color: var(--color-font-accent1);
@@ -175,116 +177,59 @@ header {
     }
 }
 
-
-
 .dark-white-switch {
-    width: 2.2vw;
+    width: min(2.2vw, 30px);
     padding: 0;
     background-color: transparent;
     flex-shrink: 0;
 
     img {
         width: 100%;
+        height: auto;
         margin: 0;
         display: block;
     }
 }
 
+/* PFeil auch HEader Bild */
 .down-arrow {
-    width: 3vw;
+    width: min(3vw, 45px);
+    height: auto;
     margin: 2vh 0;
 }
 
-/* Footer */
-footer {
-    position: relative;
-    width: 100%;
-    padding-top: 8vw;
-
-    .footerimg {
-        width: 100%;
-        height: auto;
-        display: block;
-    }
-    .footer-content {
-        position: absolute;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-        display: flex;
-        align-items: flex-end;
-        justify-content: space-between;
-        box-sizing: border-box;
-        padding: 2vw 5vw;
-        text-align: right;
-        color: var(--color-font-primary);
-
-        /* Social-Media-Icons links */
-        > div:first-child {
-            display: flex;
-            align-items: center;
-            gap: 1.5vw;
-
-            img {
-                width: 2.5vw;
-                height: auto;
-                display: block;
-            }
-        }
-
-        /* Navigation + Copyright rechts */
-        .footer-right {
-            text-align: right;
-            color: var(--color-font-primary);
-        }
-        ul {
-            list-style: none;
-            margin-bottom: 0.5em;
-        }
-        a {
-            color: var(--color-font-primary);
-            font-family: var(--font-secondary);
-            font-weight: bolder;
-            font-size: 1.2em;
-        }
-        a:hover {
-            color: var(--color-accent1);
-        }
-        .copyright {
-            border-top: 2px solid var(--color-font-primary);
-            padding-top: 0.4em;
-            color: var(--color-font-primary);
-        }
-    }
-}
 
 
-
-/* Individueller Teil je nach Seite */
-
-
-/* Home-Site Nutri Facts */
+/*Home-Site Nutri Facts*/
 .nutri-facts {
     display: flex;
-    padding: 5vw 10vw 0 10vw;
-    font-size: 1.5em;
     justify-content: space-between;
-    align-items: center;
+    align-items: flex-start;
+    gap: min(2vw, 30px);
+    padding: min(5vw, 70px) 20px 0 20px;
+    font-size: min(1.4vw, 1.3rem);
     margin: 0 auto;
-    max-width: calc(var(--globalmaxwidth) - 15vw);
+    max-width: var(--globalmaxwidth);
+    box-sizing: border-box;
 
     div {
+        flex: 1;
+        min-width: 0;
         display: flex;
         flex-direction: column;
         align-items: center;
-        justify-content: space-between;
+        text-align: center;
 
         img {
-            margin-bottom: -60px;
-            width: 140%;
+            width: 100%;
+            max-width: 220px;
+            height: auto;
+            margin-bottom: min(-1.5vw, -12px);
+            display: block;
         }
         strong {
             font-size: 2em;
+            line-height: 1.1;
         }
     }
 }
@@ -293,48 +238,61 @@ footer {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 1vw 0 5vw 0;
+    padding: min(2vw, 30px) 20px min(5vw, 70px) 20px;
+    max-width: var(--globalmaxwidth);
+    margin: 0 auto;
+    box-sizing: border-box;
 
+    h2 {
+        font-size: min(5vw, 4.5rem);
+        text-align: center;
+    }
     p {
         text-align: center;
-        font-size: 2em;
+        font-size: min(2vw, 1.8rem);
     }
     .beschreibung-banane {
-        font-size: 1em;
-        padding: 1vw 0;
+        font-size: min(1.2vw, 1.15rem);
+        padding: min(1vw, 16px) 0;
+        max-width: 700px;
+    }
+    img {
+        width: min(45vw, 550px);
+        height: auto;
     }
 }
 
-/* Home-Site Section Weltbananentag */
+/*Home-Site Section Weltbananentag*/
 .weltbananentag-home {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 8vw 0;
+    padding: min(7vw, 100px) 20px;
+    text-align: center;
 
     h2 {
         font-family: var(--font-primary);
-        font-size: 2em;
+        font-size: min(2.2vw, 2rem);
         color: var(--color-font-accent1);
     }
     p {
-        font-size: 6em;
+        font-size: min(6vw, 5.5rem);
         font-family: var(--font-secondary);
+        margin: 10px 0 25px 0;
     }
 }
 
-/* Home-Site Section Bananaforest Sound */
+/*Home-Site Section Bananaforest Sound*/
 .bananaforest-home {
     display: flex;
-    padding: 14vw 0;
+    padding: min(12vw, 180px) 20px;
     background-image: url("../img/home/banana-forest.jpg");
     background-size: cover;
     background-position: center;
-    font-size: 0.5em;
     color: var(--color-font-secondary);
     align-items: center;
     justify-content: center;
-    gap: 1vw;
+    gap: min(1.5vw, 24px);
     margin: 0 auto;
 
     button {
@@ -342,121 +300,149 @@ footer {
         padding: 0;
         display: flex;
         align-items: center;
+
+        img {
+            width: min(5vw, 75px);
+            height: auto;
+        }
+    }
+    h2 {
+        font-size: min(4.2vw, 3.8rem);
     }
 }
 
-/* Home-Site Bananenbaum Beschreibung */
+/*Home-Site Bananenbaum Beschreibung*/
 .bananenbaumbeschreibung {
     display: flex;
     position: relative;
     flex-direction: column;
-    justify-content: space-between;
+    justify-content: center;
     align-items: flex-start;
     margin: 0 auto;
-    padding: 10vw 0;
+    padding: min(6vw, 90px) 40px;
     max-width: var(--globalmaxwidth);
+    min-height: 450px;
+    box-sizing: border-box;
 
     h2 {
         font-family: var(--font-primary);
         color: var(--color-font-secondary);
-        font-size: 10em;
+        font-size: min(9vw, 8rem);
+        line-height: 1;
+        margin-bottom: 20px;
+        position: relative;
+        z-index: 1;
     }
     p {
-        width: 50%;
+        width: 55%;
+        font-size: min(1.3vw, 1.25rem);
+        line-height: 1.6;
+        position: relative;
+        z-index: 1;
     }
     img {
         position: absolute;
         z-index: 2;
-        width: 600px;
-        right: -20%;
+        right: 0;
         bottom: 0;
+        height: 100%;
+        width: auto;
+        max-width: 55%;
+        object-fit: contain;
+        object-position: right bottom;
+        pointer-events: none;
     }
 }
 
-/* Home-Site Täglich gegessene Bananen */
+/*Home-Site Taeglich gegessene Bananen*/
 .rezeptehome {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 8vw 0;
+    padding: min(7vw, 100px) 20px;
+    text-align: center;
 
     h2,
     p:last-of-type {
         font-family: var(--font-primary);
-        font-size: 2em;
+        font-size: min(2.2vw, 2rem);
         color: var(--color-font-accent1);
     }
     p:first-of-type {
-        font-size: 6em;
+        font-size: min(6vw, 5.5rem);
         font-family: var(--font-secondary);
         color: var(--color-font-secondary);
     }
     .button,
     button {
-        margin-top: 2%;
+        margin-top: 25px;
     }
 }
 
-/* Home-Site Bananenquiz */
+/*Home-Site Bananenquiz*/
 .bananenquiz {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     margin: 0 auto;
-    padding: 5vw;
+    padding: min(5vw, 70px) 20px;
     max-width: var(--globalmaxwidth);
+    box-sizing: border-box;
 
     h2 {
         font-family: var(--font-primary);
         color: var(--color-font-secondary);
-        font-size: 6em;
-        padding-bottom: 3vw;
+        font-size: min(5.5vw, 4.8rem);
+        padding-bottom: min(3vw, 40px);
     }
     .quizelements {
         display: flex;
         align-items: flex-start;
-        gap: 5vw;
+        gap: min(5vw, 60px);
+        width: 100%;
 
+        img {
+            width: 50%;
+            border: 2px solid black;
+            border-radius: var(--globalborderadius);
+        }
         .quizform {
             display: flex;
             flex-direction: column;
             align-items: flex-start;
 
+            p {
+                font-family: var(--font-secondary);
+                font-size: min(2.2vw, 2rem);
+            }
             form {
                 display: flex;
                 flex-direction: column;
                 align-items: flex-start;
-                padding: 1vw 0;
-                font-size: 2em;
+                padding: min(1vw, 15px) 0;
+                font-size: min(2vw, 1.8rem);
 
                 .forminput {
-                    transform: scale(3);
-                    margin: 2vw;
+                    transform: scale(2);
+                    margin: min(1.5vw, 18px) min(1.5vw, 20px) min(1.5vw, 18px) 6px;
                 }
                 .submitform {
                     font-size: 1em;
+                    margin-top: 10px;
                 }
-            }
-            p {
-                font-family: var(--font-secondary);
-                font-size: 2em;
             }
         }
     }
-    img {
-        width: 50%;
-        border: 2px solid black;
-        border-radius: var(--globalborderadius);
-    }
 }
 
-/* Rezepte-Site Rezept Artikel Grid */
+
+/*Rezepte-Site Rezept Artikel Grid*/
 .bananenrezepte {
     display: grid;
     grid-template-columns: 1fr 1fr;
     max-width: var(--globalmaxwidth);
-    margin: 5vw auto;
-    gap: 5vw;
+    margin: min(5vw, 70px) auto;
+    gap: min(5vw, 60px);
 
     article {
         display: flex;
@@ -498,26 +484,81 @@ footer {
 }
 
 
+/*Footer*/
+footer {
+    position: relative;
+    width: 100%;
+    padding-top: min(8vw, 120px);
+
+    .footerimg {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+    .footer-content {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        box-sizing: border-box;
+        padding: min(2vw, 35px) min(5vw, 70px);
+        text-align: right;
+        color: var(--color-font-primary);
+
+        > div:first-child {
+            display: flex;
+            align-items: center;
+            gap: min(1.5vw, 24px);
+
+            img {
+                width: min(2.5vw, 36px);
+                height: auto;
+                display: block;
+            }
+        }
+
+        .footer-right {
+            text-align: right;
+            color: var(--color-font-primary);
+        }
+        ul {
+            list-style: none;
+            margin-bottom: 0.5em;
+        }
+        a {
+            color: var(--color-font-primary);
+            font-family: var(--font-secondary);
+            font-weight: bolder;
+            font-size: 1.2em;
+        }
+        a:hover {
+            color: var(--color-accent1);
+        }
+        .copyright {
+            border-top: 2px solid var(--color-font-primary);
+            padding-top: 0.4em;
+            color: var(--color-font-primary);
+        }
+    }
+}
 
 
 
 
 
-/* Responsive Teile der Webseite */
 
-/* Responsive Header auf allen Seiten */
+
+
+/*Responsive Layout)*/
 @media (max-width: 750px) {
     h1 {
         font-size: 16vw;
     }
 
-    header {
-        padding: 3vh 2vw 2vh 2vw;
-    }
-
     .topnavigation {
-        position: static;
-        transform: none;
         flex-wrap: wrap;
         max-width: 95vw;
         font-size: 3.5vw;
@@ -529,7 +570,6 @@ footer {
             margin-right: 10px;
             flex-shrink: 0;
         }
-
         ul {
             order: 3;
             width: 100%;
@@ -541,28 +581,162 @@ footer {
     }
 
     .dark-white-switch {
-        width: 7vw;
+        width: 28px;
         height: auto;
-        display: flex;
-        align-items: center;
-        justify-content: center;
         flex-shrink: 0;
 
         img {
-            width: 80%;
+            width: 100%;
             height: auto;
         }
     }
 
-    /* Scroll-Pfeil unten */
     .down-arrow {
         width: 7vw;
         height: auto;
     }
-}
+    .bananenrezepte {
+        grid-template-columns: 1fr;
+        max-width: 90vw;
+        gap: 40px;
 
-/* Responsive Teil Footer */
-@media (max-width: 750px) {
+        article .rezept-beschreibung {
+            padding: 15px 30px 25px 30px;
+        }
+    }
+
+    .nutri-facts {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px 20px;
+        max-width: 90vw;
+        padding: 40px 10px 0 10px;
+        font-size: 1.1em;
+
+        div img {
+            width: 100%;
+            max-width: 150px;
+            margin-bottom: -10px;
+        }
+    }
+
+    .bananenbaumbeschreibung {
+        align-items: center;
+        text-align: center;
+        padding: 50px 20px 0 20px;
+        max-width: 90vw;
+        min-height: auto;
+
+        h2 {
+            font-size: 13vw;
+        }
+        p {
+            width: 100%;
+            margin-top: 20px;
+        }
+        img {
+            position: static;
+            width: 80%;
+            max-width: 420px;
+            height: auto;
+            margin-top: 30px;
+        }
+    }
+
+    .bananenquiz {
+        align-items: center;
+        max-width: 90vw;
+        padding: 50px 20px;
+
+        h2 {
+            font-size: 10vw;
+            text-align: center;
+            padding-bottom: 25px;
+        }
+        .quizelements {
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+            gap: 30px;
+
+            img {
+                width: 100%;
+                max-width: 450px;
+            }
+            .quizform {
+                align-items: center;
+                width: 100%;
+
+                form {
+                    font-size: 1.5em;
+
+                    .forminput {
+                        transform: scale(1.8);
+                        margin: 12px 16px 12px 6px;
+                    }
+                    .submitform {
+                        align-self: center;
+                        margin-top: 15px;
+                        padding: 12px 30px;
+                    }
+                }
+            }
+        }
+    }
+
+    .banane-duden {
+        padding: 20px 20px 40px 20px;
+
+        h2 {
+            font-size: 12vw;
+        }
+        p {
+            font-size: 1.4em;
+        }
+        img {
+            width: 85%;
+            height: auto;
+        }
+    }
+
+    .weltbananentag-home,
+    .rezeptehome {
+        padding: 50px 20px;
+        text-align: center;
+
+        h2,
+        p:last-of-type {
+            font-size: 1.5em;
+        }
+        p {
+            font-size: 10vw;
+        }
+        .button,
+        button {
+            font-size: 1.4em;
+            padding: 12px 28px;
+            margin-top: 20px;
+        }
+    }
+    .rezeptehome p:first-of-type {
+        font-size: 12vw;
+    }
+
+    .bananaforest-home {
+        flex-direction: column;
+        text-align: center;
+        padding: 60px 20px;
+        gap: 20px;
+
+        button img {
+            width: 60px;
+            height: auto;
+        }
+        h2 {
+            font-size: 7vw;
+        }
+    }
+
     footer {
         padding-top: 40px;
 
@@ -570,7 +744,6 @@ footer {
             width: 100%;
             height: auto;
         }
-
         .footer-content {
             position: static;
             background-color: var(--color-primary);
@@ -587,12 +760,10 @@ footer {
                     width: 32px;
                 }
             }
-
             .footer-right {
                 text-align: center;
                 width: 100%;
             }
-
             ul {
                 display: flex;
                 flex-wrap: wrap;
@@ -600,30 +771,13 @@ footer {
                 gap: 15px 25px;
                 margin-bottom: 12px;
             }
-
             a {
                 font-size: 1.1em;
             }
-
             .copyright {
                 display: inline-block;
                 padding: 6px 20px 0 20px;
             }
         }
-    }
-}
-
-
-
-/* Responsive Layout für Rezepte */
-@media (max-width: 750px) {
-    .bananenrezepte {
-        grid-template-columns: 1fr;
-        max-width: 90vw;
-        gap: 40px;
-    }
-
-    .bananenrezepte article .rezept-beschreibung {
-        padding: 15px 30px 25px 30px;
     }
 }
