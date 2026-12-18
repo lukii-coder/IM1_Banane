@@ -1,90 +1,108 @@
 <!doctype html>
 <html lang="de">
 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Rezepte – Die Welt der Bananen</title>
+</head>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport"
-              content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-        <meta http-equiv="X-UA-Compatible" content="ie=edge">
+<body data-theme="light" class="brown-background">
 
-        <!-- Verlinkung des CSS   -->
-        <link rel="stylesheet" href="css/style.css">
+<header id="header-rezepte">
+    <nav class="topnavigation" aria-label="Hauptnavigation">
+        <!-- Logo + Text -->
+        <a href="index.html">
+            <img src="img/logo.png" alt="Bananen-Logo">
+            <span>Bana</span>
+        </a>
 
-        <title>Die Welt der Bananen</title>
-    </head>
+        <!-- Navigation -->
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rezepte.html" class="nav-view">Rezepte</a></li>
+            <li><a href="ubermich.html">Über mich</a></li>
+            <li><a href="kontakt.html">Kontakt</a></li>
+        </ul>
 
+        <!-- Light / Dark Mode Switch -->
+        <button type="button" id="toggle-theme" class="dark-white-switch" aria-label="Dark Mode umschalten">
+            <img src="img/icons/switch-to-dark.png" id="darkwhiteswitchimg" alt="">
+        </button>
+    </nav>
 
-    <!--Hauptteil der Webseite. data-theme bestimmt Light / Dark Mode-->
-    <body data-theme="light">
+    <!-- Haupttitel -->
+    <h1>Bananen</h1>
 
+    <!-- Scroll-Pfeil -->
+    <img class="down-arrow" src="img/icons/down-arrow-white.png" alt="Nach unten scrollen">
+</header>
 
-    <!--Navigation & grosses Header Bild-->
-    <header id="header-rezepte">
-
-        <nav class="topnavigation">
-            <!--Bild + Textlogo-->
-            <a href="index.html"><img src="img/logo.png" alt="Bananen-Logo"><div>Bana</div></a>
-
-            <!--Navigations Elemente der Top_Navigation-->
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="rezepte.html" class="nav-view">Rezepte</a></li>
-                <li><a href="weltbananentag.html">Weltbananentag</a></li>
-                <li><a href="ubermich.html">Über mich</a></li>
-                <li><a href="kontakt.html">Kontakt</a></li>
-            </ul>
-
-            <!-- Icon um von White zu Dark Mode zu wechseln       -->
-            <a class="dark-white-switch" href=""><img src="img/icons/switch-to-dark.png" alt="Switch to dark Symbol"></a>
-        </nav>
-
-        <!-- Titel + Pfeil um nach unten zu scrollen-->
-        <h1>Rezepte</h1>
-        <img class="down-arrow" src="img/icons/down-arrow-white.png" alt="Pfeil um nach unten zu scrollen">
-
-
-    </header>
-
-<!--Section Bananenrezepte-->
-<section class="bananenrezepte">
+<main>
+    <section class="bananenrezepte">
         <article>
-        <img src="img/rezepte/rezept1.png" alt="Bananenkuchen">
-        <h2>Bananenbrot</h2>
-        <div class="rezept-beschreibung">
-            <ul>
-                <li>3 sehr reife Bananen</li>
-                <li>50ml Hafermilch</li>
-                <li>80ml neutrales Öl</li>
-                <li>100g Zucker</li>
-                <li>200g Mehl</li>
-                <li>1 TL Backpulver</li>
-                <li>1 Prise Salz</li>
-            </ul>
-            <p>Zerdrücke die Bananen einfach zu Mus und verrühre sie mit der Pflanzenmilch, dem Öl und dem Zucker, bevor du Mehl, Backpulver und Salz kurz unterhebst und alles in einer gefetteten Kastenform bei 180°C für 50–60 Minuten backst.</p>
+            <img src="img/rezepte/rezept1.png" alt="Bananenbrot">
+            <h2>Bananenbrot</h2>
+            <div class="rezept-beschreibung">
+                <ul>
+                    <li>3 sehr reife Bananen</li>
+                    <li>50 ml Hafermilch</li>
+                    <li>80 ml neutrales Öl</li>
+                    <li>100 g Zucker</li>
+                    <li>200 g Mehl</li>
+                    <li>1 TL Backpulver</li>
+                    <li>1 Prise Salz</li>
+                </ul>
+                <p>Zerdrücke die Bananen einfach zu Mus und verrühre sie mit der Pflanzenmilch, dem Öl und dem Zucker, bevor du Mehl, Backpulver und Salz kurz unterhebst und alles in einer gefetteten Kastenform bei 180 °C für 50–60 Minuten backst.</p>
+            </div>
+        </article>
+
+        <article>
+            <img src="img/rezepte/rezept2.png" alt="Bananenpudding">
+            <h2>Bananenpudding</h2>
+            <div class="rezept-beschreibung">
+                <ul>
+                    <li>2 sehr reife Bananen</li>
+                    <li>400 ml Hafermilch</li>
+                    <li>40 g Speisestärke</li>
+                    <li>2 EL Zucker</li>
+                    <li>1 EL Erdnussmus</li>
+                    <li>2 EL vegane Schokodrops</li>
+                    <li>optional Vanilleextrakt</li>
+                </ul>
+                <p>Püriere alle Zutaten (bis auf die Schokodrops) zusammen fein, koche die Mischung in einem Topf unter ständigem Rühren auf, bis sie andickt, rühre dann die Schokodrops unter und fülle den Pudding zum Abkühlen in kleine Schälchen.</p>
+            </div>
+        </article>
+    </section>
+</main>
+
+<footer class="brown-background">
+    <img class="footerimg" src="img/Footer.png" alt="">
+
+    <div class="footer-content">
+        <div>
+            <img src="img/icons/linkedin.png" alt="LinkedIn">
+            <img src="img/icons/instagram.png" alt="Instagram">
+            <img src="img/icons/whatsapp.png" alt="WhatsApp">
         </div>
-    </article>
-    <article>
-        <img src="img/rezepte/rezept2.png" alt="Bananenkuchen">
-        <h2>Bananenpudding</h2>
-        <div class="rezept-beschreibung">
-            <ul>
-                <li>2 sehr reife Bananen</li>
-                <li>400 ml Hafermilch</li>
-                <li>40g Speisestärke</li>
-                <li>2 EL Zucker</li>
-                <li>1 EL Erdnussmus</li>
-                <li>2 EL vegane Schokodrops</li>
-                <li>optional Vannilleextrakt</li>
-            </ul>
-            <p>Püriere alle Zutaten (bis auf die Schokodrops) zusammen fein, koche die Mischung in einem Topf unter ständigem Rühren auf, bis sie andickt, rühre dann die Schokodrops unter und fülle den Pudding zum Abkühlen in kleine Schälchen.</p>
+
+        <!-- GEÄNDERT: nav und copyright zusammen in einen Container, damit beide rechtsbündig bleiben -->
+        <div class="footer-right">
+            <nav aria-label="Footer-Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rezepte.html">Rezepte</a></li>
+                    <li><a href="ubermich.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+            <p class="copyright">© Lukas Spillmann</p>
         </div>
-    </article>
-</section>
+    </div>
+</footer>
 
-
-
-
-
-    </body>
+<script src="script/script.js"></script>
+<script src="script/toggle-dark-white.js"></script>
+</body>
 </html>

@@ -1,165 +1,149 @@
 <!doctype html>
 <html lang="de">
 
-
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
-    <meta http-equiv="X-UA-Compatible" content="ie=edge">
-
-    <!-- Verlinkung des CSS   -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-
     <title>Die Welt der Bananen</title>
 </head>
 
-
-<!--Hauptteil der Webseite. data-theme bestimmt Light / Dark Mode-->
 <body data-theme="light">
 
-
-<!--Navigation & grosses Header Bild-->
 <header id="header-home">
+    <nav class="topnavigation" aria-label="Hauptnavigation">
+        <!-- Logo + Text -->
+        <a href="index.html">
+            <img src="img/logo.png" alt="Bananen-Logo">
+            <span>Bana</span>
+        </a>
 
-    <nav class="topnavigation">
-<!--Bild + Textlogo-->
-        <a href="index.html"><img src="img/logo.png" alt="Bananen-Logo"><div>Bana</div></a>
-
-<!--Navigations Elemente der Top_Navigation-->
+        <!-- Navigation -->
         <ul>
             <li><a href="index.html" class="nav-view">Home</a></li>
             <li><a href="rezepte.html">Rezepte</a></li>
-            <li><a href="weltbananentag.html">Weltbananentag</a></li>
             <li><a href="ubermich.html">Über mich</a></li>
             <li><a href="kontakt.html">Kontakt</a></li>
         </ul>
 
-<!-- Icon um von White zu Dark Mode zu wechseln       -->
-        <button id="toggle-theme" class="dark-white-switch"><img src="img/icons/switch-to-dark.png" id="darkwhiteswitchimg" alt="Switch to dark Symbol"></button>
+        <!-- Light / Dark Mode Switch -->
+        <button type="button" id="toggle-theme" class="dark-white-switch" aria-label="Dark Mode umschalten">
+            <img src="img/icons/switch-to-dark.png" id="darkwhiteswitchimg" alt="">
+        </button>
     </nav>
 
-<!-- Titel + Pfeil um nach unten zu scrollen-->
-        <h1>Bananen</h1>
-        <img class="down-arrow" src="img/icons/down-arrow-white.png" alt="Pfeil um nach unten zu scrollen">
+    <!-- Haupttitel -->
+    <h1>Bananen</h1>
 
-
+    <!-- Scroll-Pfeil -->
+    <img class="down-arrow" src="img/icons/down-arrow-white.png" alt="Nach unten scrollen">
 </header>
 
-
-<!--gesamter Webseiten Content. unterteilt in verschiedene Abschnitte-->
 <main>
-
-<!--Section Bananen Nutri Facts + Duden Beschreibung-->
+    <!-- Section Bananen Nutri Facts + Duden Beschreibung -->
     <section>
         <div class="nutri-facts">
-            <div><img src="img/home/score-water.png" alt="Score Wasser"><b>75%</b>Wasser</div>
-            <div><img src="img/home/score-eiweiss.png" alt="Score Wasser"><b>1%</b>Eiweiss</div>
-            <div><img src="img/home/score-ballaststoffe.png" alt="Score Wasser"><b>2,5%</b>Ballaststoffe</div>
-            <div><img src="img/home/score-zucker.png" alt="Score Wasser"><b>12%</b>natü. Zucker</div>
+            <div><img src="img/home/score-water.png" alt="Icon Wasser"><strong>75%</strong> Wasser</div>
+            <div><img src="img/home/score-eiweiss.png" alt="Icon Eiweiss"><strong>1%</strong> Eiweiss</div>
+            <div><img src="img/home/score-ballaststoffe.png" alt="Icon Ballaststoffe"><strong>2,5%</strong> Ballaststoffe</div>
+            <div><img src="img/home/score-zucker.png" alt="Icon Zucker"><strong>12%</strong> natü. Zucker</div>
         </div>
+
         <div class="banane-duden">
             <h2>Banane, die</h2>
             <p>
                 Substantiv, feminin <br>
-                Ba | na | ne <br>
+                Ba | na | ne
+            </p>
             <p class="beschreibung-banane">wohlschmeckende, längliche, gelbe Frucht einer baumähnlichen tropischen Staude</p>
-            <img src="img/home/banane.png" alt="Mehrere Bananenstuecke und ganze Bananen">
+            <img src="img/home/banane.png" alt="Mehrere Bananenstücke und ganze Bananen">
         </div>
     </section>
 
-
-<!--Section Countdown bis zum Weltbananentag-->
-    <section class="weltbananentag-home , brown-background">
-        <h3>Weltbananentag</h3>
+    <!-- Section Countdown bis zum Weltbananentag -->
+    <section class="weltbananentag-home brown-background">
+        <h2>Weltbananentag</h2>
         <p id="countdownhome">45T 18H 12Min 24Sek</p>
-        <button onclick="window.location.href='/weltbananentag.html'" >Mehr erfahren</button>
+        <a href="weltbananentag.html" class="button">Mehr erfahren</a>
     </section>
 
-<!--Section Bananaforest Soundeffect-->
+    <!-- Section Bananaforest Soundeffect -->
     <section class="bananaforest-home">
-        <img src="img/icons/button-play.png" alt="Musik abspielen" onclick="changeimg()" id="playbutton">
+        <button type="button" onclick="changeimg()" aria-label="Sound abspielen">
+            <img src="img/icons/button-play.png" alt="" id="playbutton">
+        </button>
         <h2>Experience the sound of the banana forest.</h2>
-
     </section>
 
-<!--Section Bananenbaum Beschreibung-->
+    <!-- Section Bananenbaum Beschreibung -->
     <section class="bananenbaumbeschreibung">
         <h2>Bananenbaum</h2>
         <p>Obwohl er oft so genannt wird, ist der Bananenbaum eigentlich kein echter Baum, sondern die größte krautige Pflanze der Welt. Er wächst vor allem in tropischen und subtropischen Regionen, wo er viel Wärme und Feuchtigkeit für sein schnelles Wachstum benötigt. Nach etwa einem Jahr bildet die Pflanze einen einzigen mächtigen Fruchtstand aus, an dem die Bananen in dichten Büscheln reifen. Sobald diese Früchte geerntet sind, stirbt die Mutterpflanze ab, doch aus ihrem Wurzelstock wachsen bereits neue Schösslinge für die nächste Generation heran.</p>
         <img src="img/home/bananenbaum.png" alt="Bananenbaum">
     </section>
 
-<!-- Section Taeglich gegessene Bananen-->
-    <section class="brown-background , rezeptehome">
-        <h3>Täglich werden weltweit ca.</h3>
+    <!-- Section Täglich gegessene Bananen -->
+    <section class="brown-background rezeptehome">
+        <h2>Täglich werden weltweit ca.</h2>
         <p>274'000'000</p>
-        <h3>Bananen gegessen</h3>
-        <button onclick="window.location.href='/rezepte.html'" >Entdecke die besten Rezepte</button>
+        <p>Bananen gegessen</p>
+        <a href="rezepte.html" class="button">Entdecke die besten Rezepte</a>
     </section>
 
-<!--Section Bananenquiz-->
+    <!-- Section Bananenquiz -->
     <section class="bananenquiz">
         <h2>Das Bananensorten Quiz</h2>
         <div class="quizelements">
-            <img src="img/home/cavendish.jpg" alt="Bananen Sorte Cavendish">
+            <img src="img/home/cavendish.jpg" alt="Bananensorte Cavendish">
             <div class="quizform">
-                <p>Wie heisst dieses Sorte?</p>
+                <p>Wie heisst diese Sorte?</p>
                 <form action="">
                     <label>
-                        <input type="radio" name="options" value="" class="forminput" required>
-                           Cavendish
+                        <input type="radio" name="options" value="cavendish" class="forminput" required>
+                        Cavendish
                     </label>
                     <label>
-                        <input type="radio" name="options" value="" class="forminput">
-                           Pflauser
+                        <input type="radio" name="options" value="pflauser" class="forminput">
+                        Pflauser
                     </label>
                     <label>
-                        <input type="radio" name="options" value="" class="forminput">
-                           Rundisago
+                        <input type="radio" name="options" value="rundisago" class="forminput">
+                        Rundisago
                     </label>
                     <input type="submit" value="Antwort einloggen" class="submitform">
                 </form>
             </div>
         </div>
-
-
     </section>
-
 </main>
 
 
-<!--Bananen Footer mit kleiner Navigation - auf jeder Seite gleich-->
+<footer class="brown-background">
+    <img class="footerimg" src="img/Footer.png" alt="">
 
-    <footer class="brown-background">
-        <img class="footerimg" src="img/Footer.png" alt="">
-
-        <div class="footer-content">
-            <div>
-                <img src="img/icons/linkedin.png" alt="">
-                <img src="img/icons/instagram.png" alt="">
-                <img src="img/icons/whatsapp.png" alt="">
-            </div>
-                <p>
-                    ---------------------- <br>
-                    <a href="index.html">Home</a> <br>
-                    <a href="rezepte.html">Rezepte</a> <br>
-                    <a href="weltbananentag.html">Weltbananentag</a> <br>
-                    <a href="ubermich.html">Über mich</a> <br>
-                    <a href="kontakt.html">Kontakt</a> <br>
-                    ---------------------- <br>
-                    ©Lukas Spillmann
-             </p>
+    <div class="footer-content">
+        <div>
+            <img src="img/icons/linkedin.png" alt="LinkedIn">
+            <img src="img/icons/instagram.png" alt="Instagram">
+            <img src="img/icons/whatsapp.png" alt="WhatsApp">
         </div>
 
-    </footer>
-
+        <!-- GEÄNDERT: nav und copyright zusammen in einen Container, damit beide rechtsbündig bleiben -->
+        <div class="footer-right">
+            <nav aria-label="Footer-Navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="rezepte.html">Rezepte</a></li>
+                    <li><a href="ubermich.html">Über mich</a></li>
+                    <li><a href="kontakt.html">Kontakt</a></li>
+                </ul>
+            </nav>
+            <p class="copyright">© Lukas Spillmann</p>
+        </div>
+    </div>
+</footer>
 
 <script src="script/script.js"></script>
 <script src="script/toggle-dark-white.js"></script>
 </body>
-
-
-
-
 </html>
