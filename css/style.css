@@ -63,9 +63,9 @@ h2 {
     font-size: min(5vw, 4.5rem);
 }
 h3 {
-    font-family: var(--font-primary);
-    font-size: min(2vw, 2rem);
-    color: var(--color-font-accent1);
+    font-family: var(--font-secondary);
+    font-size: 2vw;
+    color: var(--color-font-primary);
 }
 
 
@@ -128,12 +128,14 @@ header {
 #header-rezepte {
     background-image: url("../img/headerimg/headerimg-rezepte.jpg");
 }
+#header-ubermich {
+    background-image: url("../img/headerimg/uber-mich.png");
+}
 
 /*Header Navigation*/
 .topnavigation {
     background-color: var(--color-secondary);
     border-radius: var(--globalborderadius);
-    font-family: var(--font-primary);
     font-size: min(1.5vw, 20px);
     display: flex;
     justify-content: space-between;
@@ -149,10 +151,12 @@ header {
         align-items: center;
         color: var(--color-font-secondary);
         white-space: nowrap;
+        font-family: var(--font-secondary);
 
         span {
             font-size: 2.2em;
             color: var(--color-font-accent1);
+            font-family: var(--font-primary);
         }
     }
     img {
@@ -338,6 +342,7 @@ header {
         font-size: min(1.3vw, 1.25rem);
         line-height: 1.6;
         position: relative;
+        color: var(--color-font-primary);
         z-index: 1;
     }
     img {
@@ -481,6 +486,19 @@ header {
             padding-left: 1vw;
         }
     }
+}
+
+
+
+/* CSS Über mich Seite */
+
+.uber-mich{
+    background-color: var(--color-primary);
+}
+.impressum{
+   p{
+       width: 100% ;
+   }
 }
 
 
