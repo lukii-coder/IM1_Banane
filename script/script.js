@@ -1,4 +1,3 @@
-
 // Countdown bis zum Weltbananentag -> 20. Mai 2027 in xxT xxH xxMin xxSek
 
 const weltbananentag = new Date("2027-05-20T00:00:00").getTime()
@@ -33,20 +32,13 @@ const countdown = setInterval(() => {
 var toggle = true
 const track = new Audio("../audio/bananforest.mp3");
 function changeimg() {
-if (toggle === true){
-    document.getElementById("playbutton").src = "img/icons/button-stop.png"
-    track.play()
-}else{
-    document.getElementById("playbutton").src = "img/icons/button-play.png"
-    track.pause()
-    track.currentTime = 0;
+    if (toggle === true){
+        document.getElementById("playbutton").src = "img/icons/button-stop.png"
+        track.play()
+    }else{
+        document.getElementById("playbutton").src = "img/icons/button-play.png"
+        track.pause()
+        track.currentTime = 0;
+    }
+    toggle = !toggle
 }
-toggle = !toggle
-}
-
-
-
-
-
-
-

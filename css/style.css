@@ -132,6 +132,10 @@ header {
     background-image: url("../img/headerimg/uber-mich.png");
 }
 
+#headerkontakt {
+    background-image: url("../img/headerimg/headerimg-kontakt.jpeg");
+}
+
 /*Header Navigation*/
 .topnavigation {
     background-color: var(--color-secondary);
@@ -563,6 +567,97 @@ footer {
     }
 }
 
+/* CSS kontakt Seite */
+.kontakt-section {
+    min-height: auto;
+}
+
+.kontakt-section .kontakt-intro {
+    width: 100%;
+    margin-bottom: min(4vw, 50px);
+}
+
+.kontakt-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: min(4vw, 50px);
+    width: 100%;
+    align-items: start;
+}
+
+.kontakt-section .kontakt-bild {
+    position: static;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    pointer-events: auto;
+    display: block;
+}
+
+.kontakt-form {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+}
+
+.form-row {
+    display: grid;
+    gap: 20px;
+}
+
+.row-name {
+    grid-template-columns: 1fr 1.4fr;
+}
+
+.row-adresse {
+    grid-template-columns: 1fr 75px;
+}
+
+.field {
+    position: relative;
+    width: 100%;
+}
+
+.field label {
+    position: absolute;
+    top: -0.75em;
+    left: 14px;
+    background-color: var(--color-primary);
+    padding: 0 6px;
+    font-family: var(--font-primary);
+    font-size: min(1.8vw, 1.5rem);
+    color: var(--color-font-secondary);
+    line-height: 1;
+    z-index: 2;
+}
+
+.field input,
+.field textarea {
+    width: 100%;
+    box-sizing: border-box;
+    background-color: transparent;
+    border: 1.5px solid var(--color-font-primary);
+    border-radius: 6px;
+    padding: 16px 14px 10px 14px;
+    font-family: var(--font-fliesstext);
+    font-size: 1.1rem;
+    color: var(--color-font-primary);
+    outline: none;
+}
+
+.field textarea {
+    resize: vertical;
+    min-height: 130px;
+}
+
+.kontakt-btn {
+    width: 100%;
+    font-size: min(1.6vw, 1.5rem);
+    padding: 14px 20px;
+    text-align: center;
+}
+
 
 
 
@@ -797,5 +892,33 @@ footer {
                 padding: 6px 20px 0 20px;
             }
         }
+    }
+    .kontakt-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .kontakt-section .kontakt-bild {
+        margin-top: 0;
+        width: 100%;
+        margin-bottom: 5vw;
+    }
+
+    .kontakt-form {
+        text-align: left;
+    }
+
+    .row-name,
+    .row-adresse {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .field label {
+        font-size: 1.4rem;
+    }
+
+    .kontakt-btn {
+        font-size: 1.3rem;
     }
 }

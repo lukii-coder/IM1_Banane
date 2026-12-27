@@ -1,10 +1,10 @@
 // Darkmode / Lightmode Switch
 
 const browservalue = localStorage.getItem("theme")
-    console.log("LocalStorage: " + browservalue)
-    if(browservalue === "dark"){
-        document.getElementById("darkwhiteswitchimg").src = "img/icons/switch-to-light.png"
-    }
+console.log("LocalStorage: " + browservalue)
+if(browservalue === "dark"){
+    document.getElementById("darkwhiteswitchimg").src = "img/icons/switch-to-light.png"
+}
 
 
 document.addEventListener("DOMContentLoaded", () => {
