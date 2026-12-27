@@ -113,7 +113,6 @@ header {
     background-position: center;
     padding: 3vh 2vw 2vh 2vw;
     height: 100vh;
-    height: 100dvh;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -123,17 +122,16 @@ header {
 }
 
 #header-home {
-    background-image: url("../img/headerimg/headerimg-home.jpg");
+    background-image: linear-gradient(color-mix(in srgb, var(--color-secondary) 30%, transparent), color-mix(in srgb, var(--color-secondary) 30%, transparent)), url("../img/headerimg/headerimg-home.jpg");
 }
 #header-rezepte {
-    background-image: url("../img/headerimg/headerimg-rezepte.jpg");
+    background-image: linear-gradient(color-mix(in srgb, var(--color-secondary) 30%, transparent), color-mix(in srgb, var(--color-secondary) 30%, transparent)), url("../img/headerimg/headerimg-rezepte.jpg");
 }
 #header-ubermich {
-    background-image: url("../img/headerimg/uber-mich.png");
+    background-image: linear-gradient(color-mix(in srgb, var(--color-secondary) 30%, transparent), color-mix(in srgb, var(--color-secondary) 30%, transparent)), url("../img/headerimg/uber-mich.png");
 }
-
 #headerkontakt {
-    background-image: url("../img/headerimg/headerimg-kontakt.jpeg");
+    background-image: linear-gradient(color-mix(in srgb, var(--color-secondary) 30%, transparent), color-mix(in srgb, var(--color-secondary) 30%, transparent)), url("../img/headerimg/headerimg-kontakt.jpeg");
 }
 
 /*Header Navigation*/
@@ -290,6 +288,39 @@ header {
     }
 }
 
+/*Home-Site YouTube Video Bananenernte*/
+.bananenvideo-home {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 6vw 20px;
+    max-width: var(--globalmaxwidth);
+    margin: 0 auto;
+    box-sizing: border-box;
+    text-align: center;
+
+    h2 {
+        font-family: var(--font-primary);
+        color: var(--color-font-secondary);
+        font-size: 5vw;
+        margin-bottom:3vw;
+    }
+
+    .video-wrapper {
+        width: 100%;
+        max-width: 80%;
+        aspect-ratio: 16 / 9;
+        overflow: hidden;
+
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: 0;
+            display: block;
+        }
+    }
+}
+
 /*Home-Site Section Bananaforest Sound*/
 .bananaforest-home {
     display: flex;
@@ -320,7 +351,7 @@ header {
 }
 
 /*Home-Site Bananenbaum Beschreibung*/
-.bananenbaumbeschreibung {
+.content-section {
     display: flex;
     position: relative;
     flex-direction: column;
@@ -364,7 +395,7 @@ header {
 }
 
 /*Home-Site Taeglich gegessene Bananen*/
-.rezeptehome {
+.highlight-banner {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -420,6 +451,12 @@ header {
             flex-direction: column;
             align-items: flex-start;
 
+            fieldset{
+                display: flex;
+                flex-direction: column;
+                border: none;
+            }
+
             p {
                 font-family: var(--font-secondary);
                 font-size: min(2.2vw, 2rem);
@@ -433,7 +470,7 @@ header {
 
                 .forminput {
                     transform: scale(2);
-                    margin: min(1.5vw, 18px) min(1.5vw, 20px) min(1.5vw, 18px) 6px;
+                    margin: 1.5vw 1.5vw 1.5vw 18px;
                 }
                 .submitform {
                     font-size: 1em;
@@ -479,7 +516,6 @@ header {
             color: var(--color-font-secondary);
             width: 80%;
             text-align: center;
-            font-size: 10cqi;
             line-height: 1;
             margin-top: -0.55em;
             position: relative;
@@ -568,9 +604,6 @@ footer {
 }
 
 /* CSS kontakt Seite */
-.kontakt-section {
-    min-height: auto;
-}
 
 .kontakt-section .kontakt-intro {
     width: 100%;
@@ -732,13 +765,13 @@ footer {
             margin-bottom: -10px;
         }
     }
+    .bananenvideo-home h2 { font-size: 10vw; }
 
-    .bananenbaumbeschreibung {
+    .content-section{
         align-items: center;
         text-align: center;
         padding: 50px 20px 0 20px;
         max-width: 90vw;
-        min-height: auto;
 
         h2 {
             font-size: 13vw;
@@ -794,6 +827,7 @@ footer {
                     }
                 }
             }
+
         }
     }
 
@@ -813,7 +847,7 @@ footer {
     }
 
     .weltbananentag-home,
-    .rezeptehome {
+    .highlight-banner {
         padding: 50px 20px;
         text-align: center;
 
@@ -831,7 +865,7 @@ footer {
             margin-top: 20px;
         }
     }
-    .rezeptehome p:first-of-type {
+    .highlight-banner p:first-of-type {
         font-size: 12vw;
     }
 

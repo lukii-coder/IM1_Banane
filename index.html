@@ -67,6 +67,20 @@
         <a href="https://besserwisser-kalender.de/anlass/bananentag/" class="button">Mehr erfahren <img src="img/icons/new-window.png" alt=""></a>
     </section>
 
+    <!-- Section YouTube Video Bananenernte-->
+    <section class="bananenvideo-home">
+        <h2>Die Bananenernte</h2>
+        <div class="video-wrapper">
+            <iframe
+                    src="https://www.youtube.com/embed/JwdosrS6KtA"
+                    title="YouTube-Video ueber die Bananenernte"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+            </iframe>
+        </div>
+    </section>
+
     <!-- Section Bananaforest Soundeffect -->
     <section class="bananaforest-home">
         <button type="button" onclick="changeimg()" aria-label="Sound abspielen">
@@ -76,14 +90,14 @@
     </section>
 
     <!-- Section Bananenbaum Beschreibung -->
-    <section class="bananenbaumbeschreibung">
+    <section class="content-section">
         <h2>Bananenbaum</h2>
         <p>Obwohl er oft so genannt wird, ist der Bananenbaum eigentlich kein echter Baum, sondern die größte krautige Pflanze der Welt. Er wächst vor allem in tropischen und subtropischen Regionen, wo er viel Wärme und Feuchtigkeit für sein schnelles Wachstum benötigt. Nach etwa einem Jahr bildet die Pflanze einen einzigen mächtigen Fruchtstand aus, an dem die Bananen in dichten Büscheln reifen. Sobald diese Früchte geerntet sind, stirbt die Mutterpflanze ab, doch aus ihrem Wurzelstock wachsen bereits neue Schösslinge für die nächste Generation heran.</p>
         <img src="img/home/bananenbaum.png" alt="Bananenbaum">
     </section>
 
     <!-- Section Täglich gegessene Bananen -->
-    <section class="brown-background rezeptehome">
+    <section class="brown-background highlight-banner">
         <h2>Täglich werden weltweit ca.</h2>
         <p>274'000'000</p>
         <p>Bananen gegessen</p>
@@ -96,20 +110,24 @@
         <div class="quizelements">
             <img src="img/home/cavendish.jpg" alt="Bananensorte Cavendish">
             <div class="quizform">
-                <p>Wie heisst diese Sorte?</p>
-                <form action="">
-                    <label>
-                        <input type="radio" name="options" value="cavendish" class="forminput" required>
-                        Cavendish
-                    </label>
-                    <label>
-                        <input type="radio" name="options" value="pflauser" class="forminput">
-                        Pflauser
-                    </label>
-                    <label>
-                        <input type="radio" name="options" value="rundisago" class="forminput">
-                        Rundisago
-                    </label>
+                <form action="index.html">
+                    <fieldset>
+                        <legend>Wie heisst diese Sorte?</legend>
+
+                        <label>
+                            <input type="radio" name="options" value="cavendish" class="forminput" required>
+                            Cavendish
+                        </label>
+                        <label>
+                            <input type="radio" name="options" value="pflauser" class="forminput">
+                            Pflauser
+                        </label>
+                        <label>
+                            <input type="radio" name="options" value="rundisago" class="forminput">
+                            Rundisago
+                        </label>
+                    </fieldset>
+
                     <input type="submit" value="Antwort einloggen" class="submitform">
                 </form>
             </div>
@@ -123,9 +141,9 @@
 
     <div class="footer-content">
         <div>
-            <img src="img/icons/linkedin.png" alt="LinkedIn">
-            <img src="img/icons/instagram.png" alt="Instagram">
-            <img src="img/icons/whatsapp.png" alt="WhatsApp">
+            <a href="https://www.linkedin.com/feed/"><img src="img/icons/linkedin.png" alt="LinkedIn"></a>
+            <a href="https://www.instagram.com/"><img src="img/icons/instagram.png" alt="Instagram"></a>
+            <a href="https://www.whatsapp.com/"><img src="img/icons/whatsapp.png" alt="WhatsApp"></a>
         </div>
 
         <div class="footer-right">

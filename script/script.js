@@ -12,7 +12,7 @@ const countdown = setInterval(() => {
     const now = Date.now()
     const differenz = weltbananentag - now;
 
-    console.log(differenz)
+   // console.log(differenz)
 
     const tage = Math.floor(differenz / (1000 * 60 * 60 * 24));
     const stunden = Math.floor((differenz / (1000 * 60 * 60)) % 24);
