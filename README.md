@@ -20,4 +20,6 @@ Bananen sind faszinierend. Tauche ein in die Welt der Bananen
 - Der W3C Validator war leider zum Zeitpunkt der Validierung offline und konnte nicht verwendet werden. Mithilfe anderen Validatoren konnte ich den Code aber überprüfen.
 - Es hat Spass gemacht, die verschiedenen HTML Elemente auszuprobieren und mein Zeil war es auch, möglichst unterschiedliche Elemente (Video, Audio, Quiz etc.) auf der Seite zu platzieren.
 
+HTML & CSS Code wurden mit Hilfe von Gemini optimiert. Ebenfalls sind die Bilder auf der Webseite KI generiert.
+
 Lukas Spillmann, Dezember 2026
